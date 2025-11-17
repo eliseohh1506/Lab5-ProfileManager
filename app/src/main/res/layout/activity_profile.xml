@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/avatarTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Select a team flag"
+        android:textSize="20sp"
+        android:layout_marginBottom="16dp" />
+
+    <TableLayout
+        android:id="@+id/flagsTable"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:stretchColumns="*">
+
+        <!-- Row 1 -->
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp">
+
+            <ImageView
+                android:id="@+id/flag_ca_view"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:src="@drawable/flag_ca"
+                android:scaleType="centerCrop"
+                android:onClick="SetTeamIcon" />
+
+            <ImageView
+                android:id="@+id/flag_fr_view"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:src="@drawable/flag_fr"
+                android:scaleType="centerCrop"
+                android:onClick="SetTeamIcon" />
+
+            <ImageView
+                android:id="@+id/flag_us_view"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:src="@drawable/flag_us"
+                android:scaleType="centerCrop"
+                android:onClick="SetTeamIcon" />
+        </TableRow>
+
+        <!-- Row 2 -->
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp">
+
+            <ImageView
+                android:id="@+id/flag_uk_view"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:src="@drawable/flag_uk"
+                android:scaleType="centerCrop"
+                android:onClick="SetTeamIcon" />
+
+            <ImageView
+                android:id="@+id/flag_eg_view"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:src="@drawable/flag_eg"
+                android:scaleType="centerCrop"
+                android:onClick="SetTeamIcon" />
+
+            <ImageView
+                android:id="@+id/flag_jp_view"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:src="@drawable/flag_jp"
+                android:scaleType="centerCrop"
+                android:onClick="SetTeamIcon" />
+        </TableRow>
+
+        <!-- Row 3 -->
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp">
+
+            <ImageView
+                android:id="@+id/flag_kr_view"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:src="@drawable/flag_kr"
+                android:scaleType="centerCrop"
+                android:onClick="SetTeamIcon" />
+
+            <ImageView
+                android:id="@+id/flag_tr_view"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:src="@drawable/flag_tr"
+                android:scaleType="centerCrop"
+                android:onClick="SetTeamIcon" />
+
+            <ImageView
+                android:id="@+id/flag_sp_view"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:src="@drawable/flag_sp"
+                android:scaleType="centerCrop"
+                android:onClick="SetTeamIcon" />
+        </TableRow>
+    </TableLayout>
+
+</LinearLayout>
